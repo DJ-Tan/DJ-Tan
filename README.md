@@ -27,11 +27,23 @@ $ status --operator dt-001
 <p>
   <a href="https://github.com/DJ-Tan/orbit-orchard"><img src="assets/card-orbit-orchard.svg" width="49%" alt="orbit-orchard: gravity-slingshot puzzle game for the browser"></a>
   <a href="https://github.com/DJ-Tan/sigil-strike"><img src="assets/card-sigil-strike.svg" width="49%" alt="sigil-strike: two-player hand-sign fighter read live from a webcam"></a>
-  <a href="https://dj-tan.github.io/#projects"><img src="assets/card-kuro.svg" width="49%" alt="kuro: training-data platform for a 50+ TB multimodal corpus (private)"></a>
+  <a href="https://dj-tan.github.io/#kuro"><img src="assets/card-kuro.svg" width="49%" alt="kuro: training-data platform for a 50+ TB multimodal corpus (demo video)"></a>
   <a href="https://github.com/DJ-Tan/Orbital"><img src="assets/card-pillbot.svg" width="49%" alt="PillBot: Android companion app for an automated pill dispenser"></a>
 </p>
 
-<sub>&gt; orbit-orchard is playable at <a href="https://orbit-orchard.web.app">orbit-orchard.web.app</a> &nbsp;·&nbsp; kuro is private, details on the <a href="https://dj-tan.github.io/#projects">portfolio</a></sub>
+<sub>&gt; orbit-orchard is playable at <a href="https://orbit-orchard.web.app">orbit-orchard.web.app</a></sub>
+
+#### kuro, in motion
+
+<a href="https://dj-tan.github.io/#kuro"><img src="assets/kuro-demo.gif" width="100%" alt="Tour of the kuro interface: dashboard, sample explorer, job queue, label review, export recipes and experiment tracking"></a>
+
+kuro turns scattered image, video, audio and text data into deduplicated, labelled, training-ready shards, with no network access. Recent additions:
+
+- **Job queue** with a priority lane, sending GPU stages to Run:ai and the rest to a local worker
+- **Evaluate page** that submits lmms-eval runs and collects the scores
+- **MCP server**, so an LLM client can read the catalog, watch jobs and start guarded commands
+
+<sub>&gt; recorded on synthetic demo data &nbsp;·&nbsp; <a href="https://dj-tan.github.io/#kuro">watch the full-resolution video</a> &nbsp;·&nbsp; source is private, access on request</sub>
 
 ### `PNL.03` &nbsp;Toolkit
 

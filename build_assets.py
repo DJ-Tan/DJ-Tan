@@ -315,9 +315,9 @@ def main():
          "Two-player hand-sign fighter, read live from a webcam", "DSO WOS 2026",
          ["Python", "MediaPipe", "CNN", "PyInstaller"],
          "sigil-strike: two hand-landmark skeletons face off with detection labels")
-    card("kuro", 3, "RESTRICTED", AMBER, AMBER, art_kuro(), "kuro",
+    card("kuro", 3, "DEMO", GREEN, AMBER, art_kuro(), "kuro",
          "Training-data platform for a 50+ TB multimodal corpus", "10M+ SAMPLES",
-         ["Ray", "DuckDB", "PyArrow", "CLIP", "Streamlit"],
+         ["Ray", "DuckDB", "CLIP", "Streamlit", "MCP"],
          "kuro: media is ingested, deduplicated, catalogued and exported as shards")
     card("pillbot", 4, "PUBLIC", GREEN, AMBER, art_pillbot(), "PillBot",
          "Android companion app for an automated pill dispenser", "NUS ORBITAL 2021",
